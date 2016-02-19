@@ -21,3 +21,8 @@ mybatis的官网定义如下：
 sqlSession不是线程安全的，作用域最好在方法级别
 
 ***
+#### mybatis的使用方式
+1. unique identifier statement
+2. mapper interface
+3. annotation
+4. 与spring集成
